@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+/* Colours are taken from his portrait: the dark studio backdrop and its bronze light. */
+:root {
+  color-scheme: light;
+  --blue: #1a87fe; /* iDealz logo only */
+  --bronze: #dca06a;
+  --paper: #ffffff;
+  --raised: #f4f2f0;
+  --ink: #1a1512;
+  --soft: #5f5650;
+  --line: #ddd7d2;
+  --accent: #8c4f1f;
+}
+[data-theme="dark"], .night {
+  color-scheme: dark;
+  --paper: #130e0a;
+  --raised: #221a14;
+  --ink: #ffffff;
+  --soft: #c3b8ae;
+  --line: #40342b;
+  --accent: #e3ab78;
+}
+/* Sections that stay dark in both themes, like the hero. */
+.night { background: var(--paper); color: var(--ink); }
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-raised: var(--raised);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-bronze: var(--bronze);
+  --font-sans: var(--font-anek);
+}
+
+@view-transition { navigation: auto; }
+
+@layer base {
+  html { background: var(--paper); interpolate-size: allow-keywords; scrollbar-gutter: stable; }
+  body { background: var(--paper); color: var(--ink); font-family: var(--font-sans); font-size: 1.125rem; line-height: 1.6; }
+  h1, h2, h3, .display { font-stretch: 85%; font-weight: 700; line-height: 1.04; text-wrap: balance; letter-spacing: -0.022em; }
+  p { text-wrap: pretty; }
+  a, button, summary { touch-action: manipulation; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  ::selection { background: var(--accent); color: var(--paper); }
+}
+
+@layer components {
+  .wrap { width: min(100% - 2.5rem, 78rem); margin-inline: auto; }
+  .page-title { font-size: clamp(3rem, 7vw, 5.75rem); line-height: 0.96; }
+  .section-title { font-size: clamp(2.2rem, 4.6vw, 3.75rem); line-height: 1; }
+  .text-link { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 0.25em; }
+  .text-link:hover { color: var(--accent); }
+
+  /* Frosted glass everywhere; components/glass.tsx adds refraction in Chromium. */
+  .glass {
+    position: relative;
+    background: rgb(34 26 20 / 0.9);
+    color: #fff;
+    -webkit-backdrop-filter: blur(14px) saturate(1.7);
+    backdrop-filter: blur(14px) saturate(1.7);
+    box-shadow: inset 0 1px 1px rgb(255 255 255 / 0.38), inset 0 -1px 1px rgb(0 0 0 / 0.4), 0 12px 32px -14px rgb(0 0 0 / 0.55);
+  }
+  .button { display: inline-flex; align-items: center; min-height: 3.25rem; padding: 0.4rem 1.7rem; border-radius: 0.6rem; background: var(--bronze); color: #1a1512; font-weight: 700; transition: background 0.2s; }
+  .button:hover { background: #ecbb8d; }
+
+  /* His portrait melts into the hero background instead of sitting in a box. */
+  .hero-photo { mask-image: linear-gradient(to top, transparent, #000 26%); }
+  @media (min-width: 768px) { .hero-photo { mask-image: linear-gradient(to right, transparent, #000 34%), linear-gradient(to top, transparent, #000 18%); mask-composite: intersect; } }
+
+
+  .story p { font-size: clamp(1.6rem, 3vw, 2.5rem); font-stretch: 90%; font-weight: 600; line-height: 1.14; letter-spacing: -0.018em; text-wrap: balance; }
+  .story mark { background: var(--bronze); color: #1a1512; padding: 0.02em 0.22em; border-radius: 0.12em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+
+  .press-rail { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0.5rem max(1.25rem, (100% - 78rem) / 2) 1.5rem; scroll-padding-inline: max(1.25rem, (100% - 78rem) / 2); scrollbar-color: var(--bronze) transparent; }
+  .press-rail.reel-rail > li { flex-basis: min(15.5rem, 62vw); }
+  .press-rail > li { flex: 0 0 min(20rem, 82vw); scroll-snap-align: start; }
+
+  .hero-name { font-size: clamp(2.9rem, 6.3vw, 6.5rem); line-height: 0.94; letter-spacing: -0.03em; }
+
+  .award summary { list-style: none; cursor: pointer; }
+  .award summary::-webkit-details-marker { display: none; }
+  .award::details-content { block-size: 0; overflow: clip; transition: block-size 0.35s ease, content-visibility 0.35s allow-discrete; }
+  .award[open]::details-content { block-size: auto; }
+  .award .sign { transition: rotate 0.3s; }
+  .award[open] .sign { rotate: 45deg; }
+  .award:hover, .award[open] { background: var(--raised); }
+
+  .menu { inset: 5.5rem 1.25rem auto; width: auto; margin: 0; color: var(--ink); background: var(--raised); }
+}
+
+/* The timeline and story light up in as you scroll, where the browser supports it. */
+.rail::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 3px; background: var(--line); }
+.rail::after { content: ""; position: absolute; inset: 0 auto 0 0; width: 3px; background: var(--accent); transform-origin: top; }
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .story p { font-size: clamp(1.6rem, 3vw, 2.5rem); font-stretch: 90%; font-weight: 600; line-height: 1.14; letter-spacing: -0.018em; text-wrap: balance; }
+    .rail { view-timeline: --rail; }
+    .rail::after { animation: fill linear both; animation-timeline: --rail; animation-range: cover 35% cover 75%; }
+    .rail .year { animation: ignite linear both; animation-timeline: view(); animation-range: cover 25% cover 42%; }
+  }
+}
+@keyframes light { from { color: color-mix(in srgb, var(--ink) 55%, var(--paper)); } }
+@keyframes fill { from { scale: 1 0; } }
+@keyframes ignite { from { color: var(--soft); } to { color: var(--accent); } }
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  *, ::before, ::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .glass { background: #221a14; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+}
