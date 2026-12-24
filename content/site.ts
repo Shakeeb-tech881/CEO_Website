@@ -141,7 +141,7 @@ export const timeline = [
   { year: "2012", title: "Starts selling phones online", text: "Returns to Sri Lanka and begins as a home-based reseller, with no physical shop.", source: src.ft18 },
   { year: "2015", title: "First Huawei-Singer award", text: "Named top performer at the inaugural Huawei-Singer Retail Partner Awards, and wins a car as the grand prize.", source: src.ft15 },
   { year: "2016", title: "Top performer again", text: "Recognised for a second consecutive year at Huawei Achiever’s Night.", source: src.ft16 },
-  { year: "2018", title: "Marino Mall opens", text: "iDealz Lanka opens a store on the ground floor of the Colombo 3 mall on 19 September, bringing it to four outlets.", source: src.ft18, photo: photos.marinoStore as Photo | undefined },
+  { year: "2018", title: "Marino Mall opens", text: "iDealz Lanka opens a store on the ground floor of the Colombo 3 mall on 19 September, bringing it to four outlets.", source: src.ft18 },
   { year: "2019", title: "Young Businessman of the Year", text: "Reported as a recipient at the Business World International Organisation awards in Colombo.", source: src.ft19 },
   { year: "2022", title: "Honoured in Dhaka", text: "Receives Best Retailer (Mobile Phone) at the South Asian Business Excellence Awards.", source: src.hiru22 },
   { year: "2025", title: "iPhone 17 launch", text: "Hosts the launch on 24 October at the iDealz Prime showroom.", source: src.nw25 },

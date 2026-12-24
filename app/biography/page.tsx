@@ -22,7 +22,6 @@ export default function Biography() {
                 <h3 className="text-2xl md:text-3xl">{t.title}</h3>
                 <p className="mt-2 max-w-[52ch] text-soft">{t.text}</p>
                 <Source href={t.source} label={t.title} />
-                {t.photo && <PhotoFigure photo={t.photo} className="mt-6 max-w-xl" frame="aspect-3/2" sizes="(min-width: 768px) 36rem, 85vw" />}
               </div>
             </li>
           ))}
