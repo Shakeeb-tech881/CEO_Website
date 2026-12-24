@@ -9,4 +9,5 @@
 - **Add awards:** add to the `awards` list in `content/site.ts`, newest first. `home: true` also shows it on the home page. Award night clips are in `public/videos/`, each with a `.jpg` still of the same name.
 - **Photos:** files are in `public/photos/`, captions and credits in `content/site.ts`. Confirm permission before launch.
 - **Deploy on Vercel:** import this GitHub repo at vercel.com/new. Vercel detects Next.js, so no settings are needed. Every push to `main` redeploys the site.
-- **Launch:** in Vercel, add the environment variable `NEXT_PUBLIC_SITE_URL` with the real domain (for example `https://rifkhan.com`), then set `draft` to `false` in `content/site.ts`. Until then search engines are blocked and the "to be supplied" notes show.
+- **Live:** the site is approved and `draft` is `false` in `content/site.ts`, so search engines can index it. Setting it back to `true` hides the site from search and shows "to be supplied" notes for review.
+- **Custom domain:** after connecting a domain in Vercel, add the environment variable `NEXT_PUBLIC_SITE_URL` (for example `https://rifkhan.com`) and redeploy. Without it, links shared on social media and the sitemap use the Vercel address.
