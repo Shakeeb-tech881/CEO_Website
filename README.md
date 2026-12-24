@@ -10,4 +10,4 @@
 - **Photos:** files are in `public/photos/`, captions and credits in `content/site.ts`. Confirm permission before launch.
 - **Deploy on Vercel:** import this GitHub repo at vercel.com/new. Vercel detects Next.js, so no settings are needed. Every push to `main` redeploys the site.
 - **Live:** the site is approved and `draft` is `false` in `content/site.ts`, so search engines can index it. Setting it back to `true` hides the site from search and shows "to be supplied" notes for review.
-- **Custom domain:** after connecting a domain in Vercel, add the environment variable `NEXT_PUBLIC_SITE_URL` (for example `https://rifkhan.com`) and redeploy. Without it, links shared on social media and the sitemap use the Vercel address.
+- **Domain:** the site lives at https://rifkhan17.com (registered at Namecheap until 24 December 2030, auto-renew on). The address is set in `content/site.ts`, so no environment variable is needed.

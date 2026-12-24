@@ -6,10 +6,8 @@
  */
 export const site = {
   draft: false,
-  /** The live address. Set NEXT_PUBLIC_SITE_URL in Vercel once a custom domain is connected; until then Vercel's own address is used. */
-  url:
-    process.env.NEXT_PUBLIC_SITE_URL ??
-    (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000"),
+  /** The live address, used for the sitemap, search engines and link previews. */
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://rifkhan17.com",
   name: "Ahamed Rizvi Mohamed Rifkhan",
   shortName: "Mohamed Rifkhan",
   role: "Chairman, CEO & Managing Director",
