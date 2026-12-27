@@ -29,7 +29,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="wrap flex flex-col justify-between gap-8 md:flex-row">
             <div>
               <p className="text-xl font-bold">{site.name}</p>
-              <p className="text-soft">{site.role}, {site.company}</p>
+              <p className="text-soft">{site.calling}. {site.role}, {site.company}</p>
               {site.draft && <p className="mt-4 text-accent">Draft for review. Not yet approved for publication.</p>}
             </div>
             <div className="text-base"><p className="font-semibold">Follow him</p>{site.social.map((s) => <a key={s.name} href={s.href} className="block py-1.5 hover:text-accent">{s.name}</a>)}</div>

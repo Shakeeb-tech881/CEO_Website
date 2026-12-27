@@ -8,15 +8,18 @@ export const site = {
   draft: false,
   /** The live address, used for the sitemap, search engines and link previews. */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://rifkhan17.com",
-  name: "Ahamed Rizvi Mohamed Rifkhan",
+  name: "Mohamed Rifkhan",
   shortName: "Mohamed Rifkhan",
-  role: "Chairman, CEO & Managing Director",
+  role: "Chairman",
+  /** Shown before the role, so the site still fits when he starts other ventures. */
+  calling: "Entrepreneur",
   company: "iDealz Lanka (Pvt) Ltd",
   intro:
-    "Founder of iDealz Lanka, the mobile phone retailer he started online in 2012 and grew into showrooms across Colombo.",
+    "Entrepreneur and founder of iDealz Lanka, the technology retailer he started online in 2012 and grew into three showrooms in Colombo.",
   portrait: "/portrait.webp",
-  email: "rifkhan84@gmail.com",
-  address: "No. 86, Galle Road, Colombo 04",
+  /** Business email only. Keep personal details off the site. */
+  email: "info@idealz.lk",
+  location: "Colombo, Sri Lanka",
   social: [
     { name: "Instagram", handle: "@rifkhan.17", href: "https://www.instagram.com/rifkhan.17/" },
     { name: "YouTube", handle: "@Rifkhan.17", href: "https://www.youtube.com/@Rifkhan.17" },
@@ -28,7 +31,7 @@ export const site = {
 export const nav = [
   { href: "/biography", label: "Biography" },
   { href: "/recognition", label: "Awards" },
-  { href: "/media", label: "Videos & photos" },
+  { href: "/media", label: "Photos" },
   { href: "/newsroom", label: "Press" },
   { href: "/idealz", label: "Company" },
   { href: "/contact", label: "Contact" },
@@ -54,36 +57,10 @@ export type Video = {
  * ADD VIDEOS HERE. The first "wide" video becomes the large one. Example:
  * { group: "Podcasts", label: "Podcast", title: "Building a business", youtube: "abc123XYZ00", shape: "wide" },
  */
+/** The best podcasts, shown on the home page. Everything else lives on his social media. */
 export const videos: Video[] = [
-  { group: "Launches", label: "iPhone Duo", title: "The masterpiece arrived", youtube: "UsKG5lseATQ", shape: "wide", still: "maxres1", home: true },
-  { group: "Story", label: "AI-made film, 5 minutes", title: "One in a million", youtube: "Qq9Qx5Xd-3Y", shape: "tall", still: "maxresdefault", home: true },
   { group: "Podcasts", label: "Podcast", title: "Most people realise this too late in life", youtube: "e2eHaTMm3CE", shape: "tall", home: true },
   { group: "Podcasts", label: "Podcast, in Sinhala", title: "Sometimes you have to let people go", youtube: "60xUHhnpwBQ", shape: "tall", home: true },
-  { group: "Launches", label: "HELLO18 launch", title: "Sri Lanka witnessed something extraordinary", youtube: "QCEWkedFx5c", shape: "tall", home: true },
-  { group: "Story", label: "His journey", title: "Rome wasn’t built in a day", youtube: "4NUUL-H0g2I", shape: "tall", home: true },
-  { group: "Cars", label: "Rolls-Royce Ghost", title: "Some moments carry the weight of years of dua", youtube: "bgcIAwjKPu0", shape: "tall" },
-  { group: "Launches", label: "First look", title: "iPhone Duo", youtube: "OaDXewZujxs", shape: "tall", home: true },
-  { group: "Life", label: "Discipline", title: "The strongest version of yourself", youtube: "kP15yuxOq60", shape: "tall" },
-  { group: "Family", label: "Most watched", title: "Love is in the little things", youtube: "JmK6nVJ3z48", shape: "tall" },
-  { group: "Launches", label: "HELLO18 launch", title: "One launch, countless unforgettable moments", youtube: "81Ezf88zICg", shape: "tall", home: true },
-  { group: "Cars", label: "Rolls-Royce Ghost", title: "Not every dream comes in colour", youtube: "_jF0oOl4yj0", shape: "tall" },
-  { group: "Story", label: "Gratitude", title: "Alhamdulillah", youtube: "KFl1zUAbESs", shape: "tall" },
-  { group: "Story", label: "R17", title: "No introduction needed", youtube: "f5138evTOkA", shape: "tall" },
-  { group: "Family", label: "Fatherhood", title: "The greatest blessing Allah trusted me with", youtube: "Twa3spWVHPM", shape: "tall" },
-  { group: "Family", label: "Fatherhood", title: "A father doesn’t always say he loves you", youtube: "0IszxxupVBs", shape: "tall" },
-  { group: "Family", label: "His mother", title: "A gift for her", youtube: "odowbZbtiKI", shape: "tall" },
-  { group: "Life", label: "Travel", title: "Words of wisdom", youtube: "eQkh0SXGLNI", shape: "tall" },
-  { group: "Life", label: "Grindelwald, Switzerland", title: "Addicted to tea", youtube: "NkL7OtQUpq0", shape: "tall" },
-  { group: "Life", label: "Music", title: "Music heals", youtube: "arJssaAW9vo", shape: "tall" },
-  { group: "Life", label: "Tamil", title: "Kannadi Poove", youtube: "-vyVPVbTPT4", shape: "tall" },
-  { group: "Cars", label: "Ferrari 488 Spider", title: "One last dance", youtube: "LEnK20Sp4_0", shape: "tall" },
-  { group: "Cars", label: "Ferrari 488 Spider", title: "Behind the wheel", youtube: "MrQLYJt-uZ8", shape: "tall" },
-  { group: "Cars", label: "Ferrari 488 Spider", title: "Sunday sunlight", youtube: "rtEcE9xpfJc", shape: "tall" },
-  { group: "Cars", label: "Ferrari", title: "“You’re a very good person”", youtube: "lwDRLqdp01w", shape: "tall" },
-  { group: "Cars", label: "Ferrari 488 Spider", title: "On the road in Colombo", youtube: "MyfXAcHeznM", shape: "tall" },
-  { group: "Cars", label: "Ferrari 488 Spider", title: "A quick pass", youtube: "DWEEXWfl11o", shape: "tall" },
-  { group: "Cars", label: "Ferrari", title: "After dark", youtube: "IcidkgpzOPg", shape: "tall" },
-  { group: "Cars", label: "Ferrari", title: "City lights", youtube: "0mMV6frjhqQ", shape: "wide" },
 ];
 
 export type Photo = { src: string; width: number; height: number; alt: string; caption: string; credit: string };
@@ -131,10 +108,18 @@ const src = {
 };
 
 export const biography = [
-  "Ahamed Rizvi Mohamed Rifkhan is a Sri Lankan businessman and the founder of iDealz Lanka (Pvt) Ltd, a retailer of mobile phones and accessories based in Colombo.",
-  "He attended Hameed Al Husseinie College in Colombo and completed a Higher National Diploma in Computer Science at the British College of Applied Studies. In 2008 he moved to the United Kingdom, where he studied computer software engineering at Middlesex University.",
-  "He returned to Sri Lanka in 2012 and began selling mobile phones from home. The business ran online, without a shop, and he worked on search and digital marketing alongside it.",
-  "Showrooms followed. By 2018 the company had opened four outlets, including one at Marino Mall in Colombo 3. It has since hosted Sri Lankan launch events for Apple and Samsung phones.",
+  "Mohamed Rifkhan is a Sri Lankan entrepreneur and the Chairman of iDealz Lanka (Pvt) Ltd, the Colombo retailer of smartphones, laptops and consumer electronics that he founded in 2012.",
+  "He trained in technology before he went into business. After school at Hameed Al Husseinie College in Colombo, he completed a Higher National Diploma in Computer Science at the British College of Applied Studies. In 2008 he moved to the United Kingdom to study computer software engineering at Middlesex University.",
+  "In 2012 he came home and started selling mobile phones from his house. There was no shop and no storefront. Customers found him online, through the search and digital marketing skills he had learned while studying, and that online-first approach became the foundation of iDealz.",
+  "From that one online store, iDealz grew into three showrooms in Colombo, including iDealz Prime and its store at Marino Mall. It has been named a top retail partner by Samsung, Huawei and OPPO, and now hosts Sri Lankan launch events for new Apple and Samsung phones.",
+  "He continues to build as an entrepreneur, with iDealz as the first of his ventures.",
+];
+
+/** Shown as a list on the Biography page. */
+export const education = [
+  ["Middlesex University, United Kingdom", "Computer software engineering, from 2008"],
+  ["British College of Applied Studies, Colombo", "Higher National Diploma in Computer Science"],
+  ["Hameed Al Husseinie College, Colombo", "School"],
 ];
 
 export const timeline = [
@@ -142,7 +127,7 @@ export const timeline = [
   { year: "2012", title: "Starts selling phones online", text: "Returns to Sri Lanka and begins as a home-based reseller, with no physical shop.", source: src.ft18 },
   { year: "2015", title: "First Huawei-Singer award", text: "Named top performer at the inaugural Huawei-Singer Retail Partner Awards, and wins a car as the grand prize.", source: src.ft15 },
   { year: "2016", title: "Top performer again", text: "Recognised for a second consecutive year at Huawei Achiever’s Night.", source: src.ft16 },
-  { year: "2018", title: "Marino Mall opens", text: "iDealz Lanka opens a store on the ground floor of the Colombo 3 mall on 19 September, bringing it to four outlets.", source: src.ft18 },
+  { year: "2018", title: "Marino Mall opens", text: "iDealz Lanka opens a store on the ground floor of the Colombo 3 mall on 19 September.", source: src.ft18 },
   { year: "2019", title: "Young Businessman of the Year", text: "Reported as a recipient at the Business World International Organisation awards in Colombo.", source: src.ft19 },
   { year: "2022", title: "Honoured in Dhaka", text: "Receives Best Retailer (Mobile Phone) at the South Asian Business Excellence Awards.", source: src.hiru22 },
   { year: "2025", title: "iPhone 17 launch", text: "Hosts the launch on 24 October at the iDealz Prime showroom.", source: src.nw25 },
@@ -182,7 +167,7 @@ export const awards: Award[] = [
   { year: "2016–2017", photo: photos.award2017, name: "Overall Winner for the Year 2017", body: "Samsung and John Keells Office Automation", detail: "Awarded to iDealz Lanka at the 2017 dealer meeting for its contribution to Samsung’s mobile business." },
   { year: "2016–2017", photo: photos.htc, name: "Priority Reseller", body: "HTC", detail: "Certifies iDealz Lanka (Pvt) Ltd as a Priority Reseller of HTC mobile phones." },
   { year: "2015–2016", home: true, photo: photos.award2016, name: "Best Retail Partner of the Year 2015/2016", body: "Huawei and Singer", date: "24 June 2016", detail: "First place for a second year running, presented at Huawei Achiever’s Night at Waters Edge.", source: src.ft16, more: [["2016-huawei-poster", "Beside his first place poster at the event"]] },
-  { year: "2014–2015", photo: photos.y2015, name: "Retail Partner of the Year 2014", body: "Huawei and Singer", date: "20 May 2015", detail: "First place at the inaugural awards, held at Waters Edge. He also won the grand prize, a Suzuki Alto car.", source: src.ft15, more: [["2015-award-stage", "Raising the plaque on stage"], ["2015-grand-prize-key", "Receiving the giant car key"], ["2015-standee", "First place poster at the venue"], ["2015-top-three", "Huawei and Singer notice of the top three dealers"], ["2015-newspaper", "Newspaper notice of the top ten Huawei dealers, 2014/15"]], clips: [{ file: "2015-best-retail-partner", title: "Receiving the award, May 2015" }, { file: "2015-grand-prize", title: "Winning the grand prize, May 2015" }] },
+  { year: "2014–2015", photo: photos.y2015, name: "Retail Partner of the Year 2014", body: "Huawei and Singer", date: "20 May 2015", detail: "First place at the inaugural awards, held at Waters Edge. He also won the grand prize, a Suzuki Alto car.", source: src.ft15, more: [["2015-award-stage", "Raising the plaque on stage"], ["2015-grand-prize-key", "Receiving the giant car key"], ["2015-standee", "First place poster at the venue"], ["2015-top-three", "Huawei and Singer notice of the top three dealers"], ["2015-newspaper", "Newspaper notice of the top ten Huawei dealers, 2014/15"]] },
   { year: "2013–2014", photo: photos.oppoTrip, name: "Singapore trip award", body: "OPPO Sri Lanka", detail: "Presented to him on stage as a boarding pass from Colombo to Singapore." },
   { year: "2013–2014", photo: photos.samsungChallenge, name: "60 40 20 Challenge trophy", body: "Samsung", detail: "Received on stage with a certificate and a gift.", more: [["samsung-challenge-award", "Holding the trophy with the presenters"], ["samsung-challenge-prize", "Accepting an envelope"], ["samsung-challenge-stage", "With the presenters at the Samsung screen"]] },
 ];
@@ -204,13 +189,13 @@ export const story = [
   "In 2012 he came home and started selling phones online.",
   "**He had no shop.**",
   "Customers found him through search and social media.",
-  "By 2018 he had opened **four showrooms.**",
+  "Today iDealz has **three showrooms.**",
 ];
 
 export const companyFacts = [
   ["Started", "2012, online"],
   ["Founder", "Mohamed Rifkhan"],
   ["Based in", "Colombo, Sri Lanka"],
-  ["Sells", "Smartphones and accessories"],
-  ["Showrooms include", "iDealz Prime and Marino Mall"],
+  ["Sells", "Smartphones, laptops and accessories"],
+  ["Showrooms", "Three, including iDealz Prime and Marino Mall"],
 ];

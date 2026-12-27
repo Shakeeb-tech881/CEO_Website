@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { PageHead, PhotoFigure, Source } from "@/components/ui";
-import { biography, photos, timeline } from "@/content/site";
+import { biography, education, photos, timeline } from "@/content/site";
 
-export const metadata: Metadata = { title: "Biography", description: "The life and career of Ahamed Rizvi Mohamed Rifkhan, founder of iDealz Lanka." };
+export const metadata: Metadata = { title: "Biography", description: "The life and career of Mohamed Rifkhan, entrepreneur and Chairman of iDealz Lanka." };
 
 export default function Biography() {
   return (
@@ -11,6 +11,17 @@ export default function Biography() {
       <section className="wrap grid gap-12 md:grid-cols-[6fr_5fr] md:gap-20">
         <div className="max-w-[62ch] space-y-6 text-xl">{biography.slice(1).map((p) => <p key={p}>{p}</p>)}</div>
         <PhotoFigure photo={photos.y2016} sizes="(min-width: 768px) 40vw, 90vw" />
+      </section>
+      <section className="wrap mt-24 md:mt-32">
+        <h2 className="section-title">Education</h2>
+        <dl className="mt-10">
+          {education.map(([place, course]) => (
+            <div key={place} className="grid gap-1 border-t border-line py-6 md:grid-cols-[1fr_1fr] md:gap-10">
+              <dt className="text-2xl font-semibold">{place}</dt>
+              <dd className="text-xl text-soft">{course}</dd>
+            </div>
+          ))}
+        </dl>
       </section>
       <section className="wrap mt-28 md:mt-40">
         <h2 className="section-title">From one website to today</h2>

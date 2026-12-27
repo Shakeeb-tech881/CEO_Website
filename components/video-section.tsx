@@ -8,6 +8,9 @@ export function VideoSection() {
   const rest = videos.filter((v) => v.shape === "tall");
   if (!videos.length && !site.draft) return null;
 
+  if (videos.length && !main) {
+    return <ul className="wrap grid max-w-3xl grid-cols-2 gap-4 md:gap-6">{rest.map((v) => <li key={v.youtube}><VideoCard video={v} /></li>)}</ul>;
+  }
   return (
     <>
       <div className="wrap">{main ? <VideoCard video={main} /> : !videos.length && <EmptySlot shape="aspect-video" label="Main video: interview or message" />}</div>

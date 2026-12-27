@@ -7,12 +7,12 @@ export const metadata: Metadata = { title: "Contact", description: "Media and bu
 export default function Contact() {
   const rows = [
     ["Email", site.email && <a className="text-link" href={`mailto:${site.email}`}>{site.email}</a>],
-    ["Office", site.address],
+    ["Based in", site.location],
     ...site.social.map((s) => [s.name, <a key={s.name} className="text-link" href={s.href}>{s.handle}</a>] as const),
   ] as const;
   return (
     <>
-      <PageHead title="Contact" portrait>For interviews, speaking invitations and business proposals.</PageHead>
+      <PageHead title="Contact" portrait>For business partnerships, media and event enquiries, please write to his office.</PageHead>
       <dl className="wrap">
         {rows.filter(([, value]) => value || site.draft).map(([label, value]) => (
           <div key={label} className="grid gap-2 border-t border-line py-7 md:grid-cols-[15rem_1fr] md:items-baseline">
