@@ -9,7 +9,7 @@ export default function Biography() {
     <>
       <PageHead title="Biography" portrait>{biography[0]}</PageHead>
       <section className="wrap grid gap-12 md:grid-cols-[6fr_5fr] md:gap-20">
-        <div className="max-w-[62ch] space-y-6 text-xl">{biography.slice(1).map((p) => <p key={p}>{p}</p>)}</div>
+        <div className="max-w-[62ch] space-y-6 text-xl hyphens-auto md:text-justify">{biography.slice(1).map((p) => <p key={p}>{p}</p>)}</div>
         <PhotoFigure photo={photos.y2016} sizes="(min-width: 768px) 40vw, 90vw" />
       </section>
       <section className="wrap mt-24 md:mt-32">

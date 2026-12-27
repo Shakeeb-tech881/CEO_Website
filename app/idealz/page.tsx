@@ -14,7 +14,7 @@ export default function Idealz() {
         <div><Logo className="mb-10 h-20" /><h2 className="section-title">Online first, then on the high street</h2></div>
         <div className="max-w-[58ch] space-y-6 text-xl">
           <p>iDealz Lanka sold its first phones online. Customers found it through search and social media, and orders were delivered across the island.</p>
-          <p>The showrooms came later. There are now three. They sell smartphones, laptops and accessories from brands including Apple and Samsung, and provide store warranty and after-sales service.</p>
+          <p>The showrooms came later, and he has opened three in Colombo. They sell smartphones, laptops and accessories from brands including Apple and Samsung, and provide store warranty and after-sales service.</p>
         </div>
       </section>
       <section className="wrap mt-24 md:mt-32">

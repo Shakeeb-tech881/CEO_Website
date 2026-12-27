@@ -15,7 +15,7 @@ export const site = {
   calling: "Entrepreneur",
   company: "iDealz Lanka (Pvt) Ltd",
   intro:
-    "Entrepreneur and founder of iDealz Lanka, the technology retailer he started online in 2012 and grew into three showrooms in Colombo.",
+    "Entrepreneur and founder of iDealz Lanka, the technology retailer he started online in 2012, for which he has opened three showrooms in Colombo.",
   portrait: "/portrait.webp",
   /** Business email only. Keep personal details off the site. */
   email: "office@rifkhan17.com",
@@ -111,8 +111,7 @@ export const biography = [
   "Mohamed Rifkhan is a Sri Lankan entrepreneur and the Chairman of iDealz Lanka (Pvt) Ltd, the Colombo retailer of smartphones, laptops and consumer electronics that he founded in 2012.",
   "He trained in technology before he went into business. After school at Hameed Al Husseinie College in Colombo, he completed a Higher National Diploma in Computer Science at the British College of Applied Studies. In 2008 he moved to the United Kingdom to study computer software engineering at Middlesex University.",
   "In 2012 he came home and started selling mobile phones from his house. There was no shop and no storefront. Customers found him online, through the search and digital marketing skills he had learned while studying, and that online-first approach became the foundation of iDealz.",
-  "From that one online store, iDealz grew into three showrooms in Colombo, including iDealz Prime and its store at Marino Mall. It has been named a top retail partner by Samsung, Huawei and OPPO, and now hosts Sri Lankan launch events for new Apple and Samsung phones.",
-  "He continues to build as an entrepreneur, with iDealz as the first of his ventures.",
+  "From that one online store, he went on to open three iDealz showrooms in Colombo, including iDealz Prime and a store at Marino Mall. It has been named a top retail partner by Samsung, Huawei and OPPO, and now hosts Sri Lankan launch events for new Apple and Samsung phones. He continues to build as an entrepreneur, with iDealz as the first of his ventures.",
 ];
 
 /** Shown as a list on the Biography page. */
@@ -189,7 +188,7 @@ export const story = [
   "In 2012 he came home and started selling phones online.",
   "**He had no shop.**",
   "Customers found him through search and social media.",
-  "Today iDealz has **three showrooms.**",
+  "He went on to open **three showrooms.**",
 ];
 
 export const companyFacts = [
@@ -197,5 +196,5 @@ export const companyFacts = [
   ["Founder", "Mohamed Rifkhan"],
   ["Based in", "Colombo, Sri Lanka"],
   ["Sells", "Smartphones, laptops and accessories"],
-  ["Showrooms", "Three, including iDealz Prime and Marino Mall"],
+  ["Showrooms opened", "Three, including iDealz Prime and Marino Mall"],
 ];
