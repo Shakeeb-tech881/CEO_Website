@@ -89,6 +89,7 @@ export const photos = {
   y2023: { src: "/photos/2023-asia-awards-wide.jpg", width: 1200, height: 800, alt: "Mohamed Rifkhan at a table holding two gold Asia Awards trophies", caption: "With his Asia Awards trophies, 2023", credit: "Office of Mohamed Rifkhan" },
   y2025: { src: "/photos/2025-iphone17.jpg", width: 1199, height: 1600, alt: "Three people holding phones outside the iDealz Prime showroom", caption: "iPhone 17 launch at iDealz Prime, 2025", credit: "Newswire" },
   y2026: { src: "/photos/2026-galaxy-s26.jpg", width: 1600, height: 1018, alt: "Five people holding new phones at the Galaxy S26 launch", caption: "Galaxy S26 launch, Colombo, 2026", credit: "Newswire" },
+  hello18: { src: "/photos/2026-hello18-launch.jpg", width: 1302, height: 912, alt: "A large group of guests on stage in front of a screen reading iDealz hello18", caption: "HELLO18, the iDealz launch of the iPhone 18 series, The Kingsbury, Colombo, October 2026", credit: "EventZ Photography" },
 } satisfies Record<string, Photo>;
 
 /** His award wall, shown at the top of the Awards page. */
