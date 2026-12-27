@@ -3,21 +3,41 @@ import { Glass } from "@/components/glass";
 import { Logo } from "@/components/logo";
 import { PhotoFigure, PressRail } from "@/components/ui";
 import { VideoSection } from "@/components/video-section";
-import { awards, companyFacts, photos, press, site, story } from "@/content/site";
+import type { Metadata } from "next";
+import { awards, companyFacts, education, photos, press, site, story } from "@/content/site";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
+
+const person = {
+  "@type": "Person",
+  "@id": `${site.url}/#person`,
+  name: site.name,
+  jobTitle: site.role,
+  description: site.intro,
+  nationality: { "@type": "Country", name: "Sri Lanka" },
+  url: site.url,
+  image: `${site.url}${site.portrait}`,
+  email: `mailto:${site.email}`,
+  sameAs: site.social.map((s) => s.href),
+  alumniOf: education.map(([place]) => ({ "@type": "EducationalOrganization", name: place.split(",")[0] })),
+  award: awards.map((a) => `${a.name}, ${a.body} (${a.year})`),
+  worksFor: {
+    "@type": "Organization",
+    name: site.company,
+    alternateName: "iDealz",
+    url: "https://idealz.lk",
+    foundingDate: "2012",
+    founder: { "@id": `${site.url}/#person` },
+    address: { "@type": "PostalAddress", addressLocality: "Colombo", addressCountry: "LK" },
+  },
+};
 
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "ProfilePage",
-  mainEntity: {
-    "@type": "Person",
-    name: site.name,
-    jobTitle: site.role,
-    nationality: "Sri Lankan",
-    url: site.url,
-    image: `${site.url}${site.portrait}`,
-    sameAs: site.social.map((s) => s.href),
-    worksFor: { "@type": "Organization", name: site.company },
-  },
+  "@graph": [
+    { "@type": "WebSite", "@id": `${site.url}/#website`, url: site.url, name: `${site.name} official website`, inLanguage: "en", about: { "@id": person["@id"] } },
+    { "@type": "ProfilePage", url: site.url, isPartOf: { "@id": `${site.url}/#website` }, mainEntity: person },
+  ],
 };
 
 export default function Home() {

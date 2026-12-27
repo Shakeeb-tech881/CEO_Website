@@ -4,7 +4,7 @@ import { PageHead, Pending, PhotoFigure } from "@/components/ui";
 import { photos } from "@/content/site";
 
 
-export const metadata: Metadata = { title: "iDealz Lanka", description: "How iDealz Lanka grew from an online phone seller into a Colombo showroom business." };
+export const metadata: Metadata = { title: "iDealz Lanka", description: "iDealz Lanka, the Colombo retailer of smartphones, laptops and accessories founded in 2012 by Mohamed Rifkhan, and its iDealz Prime and Marino Mall showrooms.", alternates: { canonical: "/idealz" } };
 
 export default function Idealz() {
   return (

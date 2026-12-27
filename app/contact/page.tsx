@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { PageHead, Pending } from "@/components/ui";
 import { site } from "@/content/site";
 
-export const metadata: Metadata = { title: "Contact", description: "Media and business contact details for the office of Mohamed Rifkhan." };
+export const metadata: Metadata = { title: "Contact", description: "Contact the office of Mohamed Rifkhan, Chairman of iDealz Lanka, for business partnerships, media and event enquiries.", alternates: { canonical: "/contact" } };
 
 export default function Contact() {
   const rows = [

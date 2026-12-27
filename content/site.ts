@@ -63,28 +63,30 @@ export const videos: Video[] = [
   { group: "Podcasts", label: "Podcast, in Sinhala", title: "Sometimes you have to let people go", youtube: "60xUHhnpwBQ", shape: "tall", home: true },
 ];
 
-export type Photo = { src: string; width: number; height: number; alt: string; caption: string; credit: string };
+export type Photo = {
+  /** Only needed when the caption has no year in it. */
+  year?: string;
+  src: string; width: number; height: number; alt: string; caption: string; credit: string };
 
-/** Press photos. Confirm permission with each publisher before launch. */
+/** Oldest first. The Photos page shows them newest first, grouped by year. */
 export const photos = {
-  oppoTrip: { src: "/photos/oppo-singapore.jpg", width: 768, height: 512, alt: "Mohamed Rifkhan on stage holding an oversized OPPO boarding pass to Singapore", caption: "OPPO partner event", credit: "Office of Mohamed Rifkhan" },
-  samsungChallenge: { src: "/photos/samsung-challenge-trophy.jpg", width: 768, height: 511, alt: "Mohamed Rifkhan receiving a phone-shaped trophy at a Samsung event", caption: "Samsung 60 40 20 Challenge", credit: "Office of Mohamed Rifkhan" },
+  oppoTrip: { year: "2013–2014", src: "/photos/oppo-singapore.jpg", width: 768, height: 512, alt: "Mohamed Rifkhan on stage holding an oversized OPPO boarding pass to Singapore", caption: "OPPO partner event", credit: "Office of Mohamed Rifkhan" },
+  samsungChallenge: { year: "2013–2014", src: "/photos/samsung-challenge-trophy.jpg", width: 768, height: 511, alt: "Mohamed Rifkhan receiving a phone-shaped trophy at a Samsung event", caption: "Samsung 60 40 20 Challenge", credit: "Office of Mohamed Rifkhan" },
   y2015: { src: "/photos/2015-award-plaque.jpg", width: 1600, height: 1067, alt: "Mohamed Rifkhan seated beside his Huawei-Singer award plaque and a giant car key", caption: "With the Huawei-Singer award and the grand prize key, May 2015", credit: "Office of Mohamed Rifkhan" },
   y2016: { src: "/photos/2016-colombo.jpg", width: 770, height: 514, alt: "Mohamed Rifkhan at an outdoor table with a laptop", caption: "Pictured in 2016", credit: "Daily FT" },
   award2016: { src: "/photos/2016-huawei-award.jpg", width: 1600, height: 1067, alt: "Mohamed Rifkhan on stage holding the Huawei-Singer Best Retail Partner plaque", caption: "Huawei Achiever’s Night, Waters Edge, June 2016", credit: "Office of Mohamed Rifkhan" },
-  htc: { src: "/photos/htc-priority-reseller.jpg", width: 1280, height: 853, alt: "Mohamed Rifkhan and a partner holding the framed HTC Priority Reseller plaque", caption: "HTC Priority Reseller plaque, iDealz showroom", credit: "Office of Mohamed Rifkhan" },
+  htc: { year: "2016–2017", src: "/photos/htc-priority-reseller.jpg", width: 1280, height: 853, alt: "Mohamed Rifkhan and a partner holding the framed HTC Priority Reseller plaque", caption: "HTC Priority Reseller plaque, iDealz showroom", credit: "Office of Mohamed Rifkhan" },
   award2017: { src: "/photos/2017-jkoa-overall-winner.jpg", width: 1600, height: 1067, alt: "Mohamed Rifkhan holding a star trophy and a certificate reading Overall Winner for the year 2017", caption: "Samsung and JKOA Dealer Meeting 2017", credit: "Office of Mohamed Rifkhan" },
   oppo2018: { src: "/photos/2018-oppo-best-retail.jpg", width: 1600, height: 1067, alt: "Mohamed Rifkhan and two others holding a framed OPPO certificate", caption: "With the OPPO certificate, June 2018", credit: "Office of Mohamed Rifkhan" },
   jkoa2018: { src: "/photos/2018-jkoa-winner.jpg", width: 1600, height: 1067, alt: "Mohamed Rifkhan receiving a framed Samsung award in front of a screen reading Winner", caption: "Samsung and JKOA Awards Night, July 2018", credit: "Office of Mohamed Rifkhan" },
   samsung2018: { src: "/photos/2018-samsung-best-partner.jpg", width: 1600, height: 1070, alt: "Mohamed Rifkhan in a dinner jacket holding two star-shaped Samsung trophies", caption: "Samsung Best Partner Awards Night, August 2018", credit: "Office of Mohamed Rifkhan" },
-  lg2018: { src: "/photos/2018-lg-abans.jpg", width: 1600, height: 1067, alt: "Mohamed Rifkhan holding three trophies and several certificates at the LG Abans event", caption: "LG Abans Partners Get-Together, September 2018", credit: "Office of Mohamed Rifkhan" },
-  desha2018: { src: "/photos/2018-desha-keerthi.jpg", width: 1600, height: 1067, alt: "Mohamed Rifkhan receiving a trophy and a red certificate", caption: "Council of Justice (of) Peace conference, Colombo, November 2018", credit: "Office of Mohamed Rifkhan" },
-  y2018: { src: "/photos/2018-portrait.jpg", width: 700, height: 400, alt: "Mohamed Rifkhan in a light jacket, outdoors", caption: "Pictured in 2018, when Marino Mall opened", credit: "Daily FT" },
   marinoSign: { src: "/photos/2018-marino-mall-sign.jpg", width: 1600, height: 1066, alt: "An iDealz flag flying outside the entrance to Marino Mall", caption: "Outside Marino Mall on opening day, 19 September 2018", credit: "Office of Mohamed Rifkhan" },
   marinoStore: { src: "/photos/2018-marino-mall-store.jpg", width: 1600, height: 1066, alt: "Mohamed Rifkhan pointing up at the iDealz sign above his new store", caption: "Opening the iDealz store at Marino Mall, 19 September 2018", credit: "Office of Mohamed Rifkhan" },
   marinoCake: { src: "/photos/2018-marino-mall-cake.jpg", width: 1400, height: 933, alt: "A grand opening cake with the iDealz logo and the date 19 September 2018", caption: "The opening day cake", credit: "Office of Mohamed Rifkhan" },
-  y2019: { src: "/photos/2019-bwio.jpg", width: 700, height: 400, alt: "Three award recipients holding trophies and certificates", caption: "BWIO awards, Taj Samudra, 2019", credit: "Daily FT" },
+  lg2018: { src: "/photos/2018-lg-abans.jpg", width: 1600, height: 1067, alt: "Mohamed Rifkhan holding three trophies and several certificates at the LG Abans event", caption: "LG Abans Partners Get-Together, September 2018", credit: "Office of Mohamed Rifkhan" },
+  desha2018: { src: "/photos/2018-desha-keerthi.jpg", width: 1600, height: 1067, alt: "Mohamed Rifkhan receiving a trophy and a red certificate", caption: "Council of Justice (of) Peace conference, Colombo, November 2018", credit: "Office of Mohamed Rifkhan" },
   kalam2019: { src: "/photos/2019-abdul-kalam-award.jpg", width: 1600, height: 1066, alt: "Mohamed Rifkhan, wearing a medal, receiving a framed award from guests in ceremonial robes", caption: "Abdul Kalam Memorial Excellence Award ceremony, Colombo, March 2019", credit: "Office of Mohamed Rifkhan" },
+  y2019: { src: "/photos/2019-bwio.jpg", width: 700, height: 400, alt: "Three award recipients holding trophies and certificates", caption: "BWIO awards, Taj Samudra, 2019", credit: "Daily FT" },
   y2022: { src: "/photos/2022-saps.jpg", width: 670, height: 380, alt: "Mohamed Rifkhan receiving a trophy on stage in Dhaka", caption: "South Asian Business Excellence Awards, Dhaka, 2022", credit: "Hiru News" },
   y2023: { src: "/photos/2023-asia-awards-wide.jpg", width: 1200, height: 800, alt: "Mohamed Rifkhan at a table holding two gold Asia Awards trophies", caption: "With his Asia Awards trophies, 2023", credit: "Office of Mohamed Rifkhan" },
   primeEntrance: { src: "/photos/2024-idealz-prime-entrance.jpg", width: 679, height: 394, alt: "The entrance to iDealz Prime decorated with a blue and white balloon arch and a red carpet", caption: "The entrance to iDealz Prime on opening day, 17 July 2024", credit: "iDealz Lanka" },

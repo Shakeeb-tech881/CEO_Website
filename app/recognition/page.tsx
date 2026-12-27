@@ -3,7 +3,7 @@ import Image from "next/image";
 import { PageHead, PhotoFigure } from "@/components/ui";
 import { awards, awardWall, type Award } from "@/content/site";
 
-export const metadata: Metadata = { title: "Awards", description: "Awards received by Mohamed Rifkhan and iDealz Lanka, year by year, with photos." };
+export const metadata: Metadata = { title: "Awards", description: "Every award received by Mohamed Rifkhan and iDealz Lanka, from Samsung, Huawei and OPPO partner awards to Asia's Mobile Icon of the Year 2023, with photos.", alternates: { canonical: "/recognition" } };
 
 const years = [...new Set(awards.map((a) => a.year))];
 const anchor = (year: string) => `y${year.replace("–", "-")}`;

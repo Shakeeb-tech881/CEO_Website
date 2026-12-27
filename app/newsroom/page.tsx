@@ -3,7 +3,7 @@ import { CopyButton } from "@/components/copy-button";
 import { PageHead, Pending, PressList } from "@/components/ui";
 import { biography, press } from "@/content/site";
 
-export const metadata: Metadata = { title: "Newsroom", description: "Press coverage and media resources for Mohamed Rifkhan and iDealz Lanka." };
+export const metadata: Metadata = { title: "Newsroom", description: "News coverage of Mohamed Rifkhan and iDealz Lanka from Daily FT, Hiru News, Newswire and Lanka Business News, with a short biography for journalists.", alternates: { canonical: "/newsroom" } };
 
 export default function Newsroom() {
   return (

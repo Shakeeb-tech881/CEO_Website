@@ -9,10 +9,14 @@ const anek = Anek_Latin({ variable: "--font-anek", subsets: ["latin"], axes: ["w
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: `${site.name} | Official website`, template: `%s | ${site.shortName}` },
+  title: { default: `${site.name} | ${site.calling} and ${site.role} of iDealz Lanka`, template: `%s | ${site.shortName}` },
   description: site.intro,
-  robots: site.draft ? { index: false, follow: false } : undefined,
-  openGraph: { type: "website", siteName: site.name, locale: "en_LK" },
+  applicationName: `${site.name} official website`,
+  authors: [{ name: `Office of ${site.name}` }],
+  keywords: ["Mohamed Rifkhan", "Rifkhan", "iDealz Lanka", "iDealz Chairman", "Sri Lankan entrepreneur", "iDealz Prime", "R17"],
+  robots: site.draft ? { index: false, follow: false } : { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large" } },
+  openGraph: { type: "profile", siteName: site.name, locale: "en_LK", firstName: "Mohamed", lastName: "Rifkhan" },
+  twitter: { card: "summary_large_image" },
 };
 
 const themeScript = `(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}document.documentElement.dataset.theme=t||"light"})()`;
