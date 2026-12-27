@@ -18,7 +18,7 @@ export const site = {
     "Entrepreneur and founder of iDealz Lanka, the technology retailer he started online in 2012 and grew into three showrooms in Colombo.",
   portrait: "/portrait.webp",
   /** Business email only. Keep personal details off the site. */
-  email: "info@idealz.lk",
+  email: "office@rifkhan17.com",
   location: "Colombo, Sri Lanka",
   social: [
     { name: "Instagram", handle: "@rifkhan.17", href: "https://www.instagram.com/rifkhan.17/" },
