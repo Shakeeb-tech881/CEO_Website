@@ -19,21 +19,14 @@ export default function Idealz() {
       </section>
       <section className="wrap mt-24 md:mt-32">
         <h2 className="section-title">Showrooms</h2>
-        <div className="mt-10 grid gap-10 md:grid-cols-2 md:gap-16">
-          <PhotoFigure photo={photos.y2025} frame="aspect-4/5 object-top" />
-          <div className="flex flex-col justify-center gap-10">
-            <div>
-              <h3 className="text-4xl">iDealz Prime</h3>
-              <p className="mt-3 max-w-[44ch] text-xl text-soft">Galle Road, Colombo. Host of the iPhone 17 launch in 2025 and the Galaxy S26 event in 2026.</p>
-            </div>
-            <div className="border-t border-line pt-10">
-              <h3 className="text-4xl">Marino Mall</h3>
-              <p className="mt-3 text-xl text-soft">Ground floor, Colombo 3. Opened on 19 September 2018.</p>
-            </div>
-          </div>
+        <h3 className="mt-12 text-4xl">iDealz Prime</h3>
+        <p className="mt-3 max-w-[52ch] text-xl text-soft">Galle Road, Colombo 4. Opened on 17 July 2024, and host of the iPhone 17 launch in 2025 and the Galaxy S26 event in 2026.</p>
+        <div className="mt-8 grid gap-8 md:grid-cols-2">
+          {[photos.primeCake, photos.primeEntrance].map((p) => <PhotoFigure key={p.src} photo={p} frame="aspect-3/2" sizes="(min-width: 768px) 45vw, 90vw" />)}
         </div>
-        <h3 className="mt-20 mb-8 text-3xl md:text-4xl">Marino Mall opening day</h3>
-        <div className="grid gap-8 md:grid-cols-3">
+        <h3 className="mt-20 border-t border-line pt-12 text-4xl">Marino Mall</h3>
+        <p className="mt-3 text-xl text-soft">Ground floor, Colombo 3. Opened on 19 September 2018.</p>
+        <div className="mt-8 grid gap-8 md:grid-cols-3">
           {[photos.marinoStore, photos.marinoSign, photos.marinoCake].map((p) => <PhotoFigure key={p.src} photo={p} frame="aspect-3/2" sizes="(min-width: 768px) 30vw, 90vw" />)}
         </div>
         <p className="mt-10"><Pending>Full list of current showrooms to be supplied</Pending></p>
