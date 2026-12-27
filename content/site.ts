@@ -7,7 +7,7 @@
 export const site = {
   draft: false,
   /** The live address, used for the sitemap, search engines and link previews. */
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://rifkhan17.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.rifkhan17.com",
   name: "Mohamed Rifkhan",
   shortName: "Mohamed Rifkhan",
   role: "Chairman",
