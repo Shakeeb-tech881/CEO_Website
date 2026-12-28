@@ -52,7 +52,7 @@ export default function Home() {
         <div className="wrap relative -mt-20 pb-12 md:mt-0 md:pt-24 md:pb-10">
           <h1 className="hero-name"><span className="block">Mohamed</span> <span className="block">Rifkhan</span></h1>
           <p className="mt-6 text-xl font-semibold text-accent md:max-w-[22ch] xl:max-w-none">{site.calling} · {site.role}, iDealz Lanka</p>
-          <p className="mt-4 max-w-[36ch] text-xl text-soft">He started selling phones online in 2012, with no shop, and went on to open three iDealz showrooms in Colombo.</p>
+          <p className="mt-4 max-w-[36ch] text-xl text-soft">He began his entrepreneurial journey in 2012 by selling mobile phones online, without a physical storefront, and went on to build iDealz Lanka into an established retail brand with three showrooms across Colombo.</p>
           <div className="mt-9 flex flex-wrap gap-4">
             <a href="/biography" className="button">Read his story</a>
             <a href="/recognition" className="button bg-white/12! text-white! hover:bg-white/22!">See his awards</a>
@@ -109,7 +109,7 @@ export default function Home() {
         <div className="wrap grid gap-12 md:grid-cols-2 md:items-center md:gap-20">
           <div>
             <h2 className="section-title">The company he built</h2>
-            <p className="mt-6 max-w-[44ch] text-xl text-soft">iDealz Lanka began online and now sells smartphones, laptops and accessories through its Colombo showrooms. He founded it and chairs it.</p>
+            <p className="mt-6 max-w-[44ch] text-xl text-soft">Founded as an online venture, iDealz Lanka has since grown into an established technology retailer, offering smartphones, laptops and accessories through its showrooms in Colombo. He is the founder and chairman of the company.</p>
             <a href="/idealz" className="button mt-8">About the company</a>
           </div>
           <div>

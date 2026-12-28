@@ -11,7 +11,7 @@ const anchor = (year: string) => `y${year.replace("–", "-")}`;
 export default function Recognition() {
   return (
     <>
-      <PageHead title="Awards">Honours given to him and to the company he leads, newest first.</PageHead>
+      <PageHead title="Awards">Awards and recognitions received by him and the company under his leadership, listed in reverse chronological order.</PageHead>
 
       <section className="wrap grid gap-12 md:grid-cols-[5fr_7fr] md:gap-20">
         <PhotoFigure photo={awardWall} frame="aspect-4/5 object-bottom" sizes="(min-width: 768px) 40vw, 90vw" />

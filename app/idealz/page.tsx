@@ -9,12 +9,12 @@ export const metadata: Metadata = { title: "iDealz Lanka", description: "iDealz 
 export default function Idealz() {
   return (
     <>
-      <PageHead title="iDealz Lanka">A Colombo retailer of smartphones, laptops and accessories, founded by Mohamed Rifkhan and chaired by him.</PageHead>
+      <PageHead title="iDealz Lanka">A Colombo-based technology retailer specialising in smartphones, laptops and accessories, established and led by its founder and Chairman, Mohamed Rifkhan.</PageHead>
       <section className="wrap grid gap-10 md:grid-cols-2 md:gap-20">
         <div><Logo className="mb-10 h-20" /><h2 className="section-title">Online first, then on the high street</h2></div>
         <div className="max-w-[58ch] space-y-6 text-xl">
-          <p>iDealz Lanka sold its first phones online. Customers found it through search and social media, and orders were delivered across the island.</p>
-          <p>The showrooms came later, and he has opened three in Colombo. They sell smartphones, laptops and accessories from brands including Apple and Samsung, and provide store warranty and after-sales service.</p>
+          <p>iDealz Lanka began by selling mobile phones online, attracting customers through search engines and social media, with orders delivered to customers across Sri Lanka.</p>
+          <p>The business later expanded into physical retail, with three showrooms established across Colombo. These outlets offer smartphones, laptops and accessories from leading brands such as Apple and Samsung, alongside in-store warranty support and after-sales services.</p>
         </div>
       </section>
       <section className="wrap mt-24 md:mt-32">
@@ -25,7 +25,7 @@ export default function Idealz() {
           {[photos.primeCake, photos.primeEntrance].map((p) => <PhotoFigure key={p.src} photo={p} frame="aspect-3/2" sizes="(min-width: 768px) 45vw, 90vw" />)}
         </div>
         <h3 className="mt-20 border-t border-line pt-12 text-4xl">Marino Mall</h3>
-        <p className="mt-3 text-xl text-soft">Ground floor, Colombo 3. Opened on 19 September 2018.</p>
+        <p className="mt-3 text-xl text-soft">Ground floor, Colombo 03. Opened on 19 September 2018.</p>
         <div className="mt-8 grid gap-8 md:grid-cols-3">
           {[photos.marinoStore, photos.marinoSign, photos.marinoCake].map((p) => <PhotoFigure key={p.src} photo={p} frame="aspect-3/2" sizes="(min-width: 768px) 30vw, 90vw" />)}
         </div>

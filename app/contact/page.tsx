@@ -12,7 +12,7 @@ export default function Contact() {
   ] as const;
   return (
     <>
-      <PageHead title="Contact" portrait>For business partnerships, media and event enquiries, please write to his office.</PageHead>
+      <PageHead title="Contact" portrait>For business collaborations, media requests and event-related enquiries, please contact his office directly.</PageHead>
       <dl className="wrap">
         {rows.filter(([, value]) => value || site.draft).map(([label, value]) => (
           <div key={label} className="grid gap-2 border-t border-line py-7 md:grid-cols-[15rem_1fr] md:items-baseline">

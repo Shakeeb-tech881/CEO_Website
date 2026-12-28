@@ -15,7 +15,7 @@ export const site = {
   calling: "Entrepreneur",
   company: "iDealz Lanka (Pvt) Ltd",
   intro:
-    "Entrepreneur and founder of iDealz Lanka, the technology retailer he started online in 2012, for which he has opened three showrooms in Colombo.",
+    "Entrepreneur and founder of iDealz Lanka, a leading technology retail brand he established online in 2012 and has since expanded into three showrooms across Colombo, Sri Lanka.",
   portrait: "/portrait.webp",
   /** Business email only. Keep personal details off the site. */
   email: "office@rifkhan17.com",
@@ -113,11 +113,15 @@ const src = {
 };
 
 export const biography = [
-  "Mohamed Rifkhan is a Sri Lankan entrepreneur and the Chairman of iDealz Lanka (Pvt) Ltd, the Colombo retailer of smartphones, laptops and consumer electronics that he founded in 2012.",
-  "He trained in technology before he went into business. After school at Hameed Al Husseinie College in Colombo, he completed a Higher National Diploma in Computer Science at the British College of Applied Studies. In 2008 he moved to the United Kingdom to study computer software engineering at Middlesex University.",
-  "In 2012 he came home and started selling mobile phones from his house. There was no shop and no storefront. Customers found him online, through the search and digital marketing skills he had learned while studying, and that online-first approach became the foundation of iDealz.",
-  "From that one online store, he went on to open three iDealz showrooms in Colombo, including iDealz Prime and a store at Marino Mall. It has been named a top retail partner by Samsung, Huawei and OPPO, and now hosts Sri Lankan launch events for new Apple and Samsung phones. He continues to build as an entrepreneur, with iDealz as the first of his ventures.",
+  "Mohamed Rifkhan is a Sri Lankan entrepreneur and the founder and Chairman of iDealz Lanka (Pvt) Ltd, a technology retail company he established in 2012, specialising in smartphones, laptops and consumer electronics, with showrooms in Colombo.",
+  "His academic background laid the foundation for his career in technology before he ventured into business. After completing his schooling at Hameed Al Husseinie College in Colombo, he pursued a Higher National Diploma in Computer Science at the British College of Applied Studies. In 2008, he moved to the United Kingdom to further his education in Computer Software Engineering at Middlesex University.",
+  "In 2012, he returned to Sri Lanka and began selling mobile phones from his home, without a physical shop or storefront. Drawing on the digital marketing and online search skills he had acquired during his studies, he attracted customers through online platforms. This digital-first business model laid the foundation for what would become iDealz Lanka.",
+  "What began as a single online store has since grown into a retail presence with three iDealz showrooms across Colombo, including iDealz Prime and a branch at Marino Mall. The company has earned recognition as a leading retail partner for brands such as Samsung, Huawei and OPPO, while also hosting local launch events for the latest Apple and Samsung devices. Continuing his journey as an entrepreneur, he has expanded into new ventures, with iDealz Lanka marking the beginning of his business journey.",
 ];
+
+/** The short biography on the Press page, for journalists to copy. */
+export const pressBio =
+  "Mohamed Rifkhan is a Sri Lankan entrepreneur and the founder and Chairman of iDealz Lanka (Pvt) Ltd, a Colombo-based technology retailer specialising in smartphones, laptops and consumer electronics. Founded in 2012, the business began as a home-based online venture after he returned to Sri Lanka and started selling mobile phones without a physical shop or storefront. Drawing on the online search and digital marketing skills he had developed during his studies, he built his initial customer base through digital platforms. This online-first approach laid the groundwork for the growth of iDealz Lanka into an established technology retail brand.";
 
 /** Shown as a list on the Biography page. */
 export const education = [
@@ -128,15 +132,15 @@ export const education = [
 
 export const timeline = [
   { year: "2008", title: "Moves to the United Kingdom", text: "Studies computer software engineering at Middlesex University.", source: src.hiru21 },
-  { year: "2012", title: "Starts selling phones online", text: "Returns to Sri Lanka and begins as a home-based reseller, with no physical shop.", source: src.ft18 },
+  { year: "2012", title: "Starts selling phones online", text: "Returns to Sri Lanka and launches an online mobile phone business, starting out as a home-based reseller without a physical storefront.", source: src.ft18 },
   { year: "2015", title: "First Huawei-Singer award", text: "Named top performer at the inaugural Huawei-Singer Retail Partner Awards, and wins a car as the grand prize.", source: src.ft15 },
   { year: "2016", title: "Top performer again", text: "Recognised for a second consecutive year at Huawei Achiever’s Night.", source: src.ft16 },
-  { year: "2018", title: "Marino Mall opens", text: "iDealz Lanka opens a store on the ground floor of the Colombo 3 mall on 19 September.", source: src.ft18 },
+  { year: "2018", title: "Marino Mall opens", text: "iDealz Lanka expands its retail presence with the opening of a ground-floor store at Marino Mall in Colombo 03 on 19 September.", source: src.ft18 },
   { year: "2019", title: "Young Businessman of the Year", text: "Reported as a recipient at the Business World International Organisation awards in Colombo.", source: src.ft19 },
   { year: "2022", title: "Honoured in Dhaka", text: "Receives Best Retailer (Mobile Phone) at the South Asian Business Excellence Awards.", source: src.hiru22 },
   { year: "2025", title: "iPhone 17 launch", text: "Hosts the launch on 24 October at the iDealz Prime showroom.", source: src.nw25 },
   { year: "2026", title: "Galaxy S26 and HELLO18", text: "Leads the Galaxy S26 event in March and the iPhone 18 launch at The Kingsbury in October.", source: src.lbn26 },
-  { year: "2026", title: "Youngest Rolls-Royce owner", text: "Takes delivery of a Rolls-Royce Ghost Extended in December, becoming the youngest Rolls-Royce owner in Sri Lanka.", source: "https://www.youtube.com/watch?v=4PFsDmUyaeE" },
+  { year: "2026", title: "Youngest Rolls-Royce owner", text: "Makes headlines as Sri Lanka’s youngest Rolls-Royce owner after taking delivery of a Rolls-Royce Ghost Extended in December.", source: "https://www.youtube.com/watch?v=4PFsDmUyaeE" },
 ];
 
 export type Award = {
@@ -189,11 +193,11 @@ export const press = [
 
 /** Home page story. Wrap words in ** to highlight them. */
 export const story = [
-  "In 2008 he left Colombo to study software in the UK.",
-  "In 2012 he came home and started selling phones online.",
-  "**He had no shop.**",
-  "Customers found him through search and social media.",
-  "He went on to open **three showrooms.**",
+  "In 2008, he left Colombo, Sri Lanka, to pursue his studies in software development in the United Kingdom.",
+  "In 2012, he returned to Sri Lanka and embarked on his entrepreneurial journey by selling mobile phones online.",
+  "**He had no physical storefront.**",
+  "He built his customer base through online search and social media platforms.",
+  "He later expanded the business by establishing **three physical showrooms** across Colombo.",
 ];
 
 export const companyFacts = [
@@ -201,5 +205,5 @@ export const companyFacts = [
   ["Founder", "Mohamed Rifkhan"],
   ["Based in", "Colombo, Sri Lanka"],
   ["Sells", "Smartphones, laptops and accessories"],
-  ["Showrooms opened", "Three, including iDealz Prime and Marino Mall"],
+  ["Showrooms opened", "iDealz Liberty Plaza, iDealz Marino Mall and iDealz Prime Colombo 4"],
 ];

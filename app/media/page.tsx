@@ -17,7 +17,7 @@ export default function Media() {
 
   return (
     <>
-      <PageHead title="Photos">Awards, launches and events, newest first. For his videos, follow him on {site.social.slice(0, 3).map((s, i) => <span key={s.name}>{i ? (i === 2 ? " and " : ", ") : ""}<a className="text-link" href={s.href}>{s.name}</a></span>)}.</PageHead>
+      <PageHead title="Photos">A chronological overview of his awards, product launches and notable events, listed from newest to oldest. Follow him on {site.social.slice(0, 3).map((s, i) => <span key={s.name}>{i ? (i === 2 ? " and " : ", ") : ""}<a className="text-link" href={s.href}>{s.name}</a></span>)} for his latest videos and updates.</PageHead>
       {[...byYear].map(([year, list]) => (
         <section key={year} className="wrap mt-16 first-of-type:mt-0 md:mt-24" aria-labelledby={`p${year}`}>
           <h2 id={`p${year}`} className="display mb-8 border-t border-line pt-8 text-5xl text-accent md:text-6xl">{year}</h2>
