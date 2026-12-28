@@ -32,7 +32,7 @@ export default function Biography() {
               <div className="md:pt-2">
                 <h3 className="text-2xl md:text-3xl">{t.title}</h3>
                 <p className="mt-2 max-w-[52ch] text-soft">{t.text}</p>
-                <Source href={t.source} label={t.title} />
+                {"source" in t && t.source && <Source href={t.source} label={t.title} />}
               </div>
             </li>
           ))}

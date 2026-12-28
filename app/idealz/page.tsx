@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Logo } from "@/components/logo";
-import { PageHead, Pending, PhotoFigure } from "@/components/ui";
+import { PageHead, PhotoFigure } from "@/components/ui";
 import { photos } from "@/content/site";
 
 
@@ -29,7 +29,8 @@ export default function Idealz() {
         <div className="mt-8 grid gap-8 md:grid-cols-3">
           {[photos.marinoStore, photos.marinoSign, photos.marinoCake].map((p) => <PhotoFigure key={p.src} photo={p} frame="aspect-3/2" sizes="(min-width: 768px) 30vw, 90vw" />)}
         </div>
-        <p className="mt-10"><Pending>Full list of current showrooms to be supplied</Pending></p>
+        <h3 className="mt-20 border-t border-line pt-12 text-4xl">Liberty Plaza</h3>
+        <p className="mt-3 text-xl text-soft">Colombo 03. Opened in 2014.</p>
       </section>
     </>
   );

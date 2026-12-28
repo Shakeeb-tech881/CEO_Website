@@ -133,6 +133,7 @@ export const education = [
 export const timeline = [
   { year: "2008", title: "Moves to the United Kingdom", text: "Studies computer software engineering at Middlesex University.", source: src.hiru21 },
   { year: "2012", title: "Starts selling phones online", text: "Returns to Sri Lanka and launches an online mobile phone business, starting out as a home-based reseller without a physical storefront.", source: src.ft18 },
+  { year: "2014", title: "Liberty Plaza showroom opens", text: "iDealz Lanka opens a showroom at Liberty Plaza in Colombo 03." },
   { year: "2015", title: "First Huawei-Singer award", text: "Named top performer at the inaugural Huawei-Singer Retail Partner Awards, and wins a car as the grand prize.", source: src.ft15 },
   { year: "2016", title: "Top performer again", text: "Recognised for a second consecutive year at Huawei Achiever’s Night.", source: src.ft16 },
   { year: "2018", title: "Marino Mall opens", text: "iDealz Lanka expands its retail presence with the opening of a ground-floor store at Marino Mall in Colombo 03 on 19 September.", source: src.ft18 },
